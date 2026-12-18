@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Talk to us — Fabriq Labs</title>
+  <meta name="description" content="Contact Fabriq Labs for finance operations AI consulting, team training, Fabriq Documents or Fabriq Books setup, hosted BYOK instances, and custom integrations." />
+  <link rel="icon" href="media/fabriq-logo.png" type="image/png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Poppins:wght@500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,500;1,8..60,500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="site.css" />
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="bar">
+    <a class="mark" href="index.html">fabriq <em>labs</em></a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary">Menu</button>
+    <nav id="primary" aria-label="Primary">
+      <div class="menu">
+        <button type="button" aria-expanded="false" aria-controls="menu-products">Products</button>
+        <div class="panel" id="menu-products" hidden>
+          <ul>
+            <li>
+              <a href="products/documents.html">
+                <strong>Fabriq Documents <span class="panel-tag">v0.1</span></strong>
+                <span>Open-source AI document &amp; pre-accounting layer on top of QuickBooks Online and any ledger.</span>
+              </a>
+            </li>
+            <li>
+              <a href="products/books.html">
+                <strong>Fabriq Books</strong>
+                <span>Open-source multi-entity AI accounting workspace, subledgers, and plain-SQL ledger.</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="menu">
+        <button type="button" aria-expanded="false" aria-controls="menu-services">Services</button>
+        <div class="panel" id="menu-services" hidden>
+          <ul>
+            <li>
+              <a href="services.html#training">
+                <strong>AI Enablement &amp; FinOps Training</strong>
+                <span>Practical workshops, coding guidance playbooks, and safe BYOK controls for finance teams.</span>
+              </a>
+            </li>
+            <li>
+              <a href="services.html#setup">
+                <strong>Setup &amp; Hosted Deployment</strong>
+                <span>Self-hosted or dedicated single-tenant BYOK setup configured for your entities and ledger.</span>
+              </a>
+            </li>
+            <li>
+              <a href="services.html#integrations">
+                <strong>Custom Integrations &amp; Workflows</strong>
+                <span>Custom ERP, bank, capture, and approval processes built on the Fabriq kernel.</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <a href="services.html" class="nav-spacer">About our practice</a>
+      <a class="btn" href="contact.html" aria-current="page">Talk to us</a>
+    </nav>
+  </header>
+
+  <main id="main" class="page">
+    <h1>Talk to us.</h1>
+    <p class="lede">Tell us about your finance team, your current accounting system, and what you want to build or deploy. We read every note and write back directly.</p>
+
+    <form id="contact-form" class="form" action="" method="post" novalidate>
+      <div class="field">
+        <label for="name">Name</label>
+        <input id="name" name="Name" type="text" autocomplete="name" required />
+        <p class="error" role="alert"></p>
+      </div>
+      <div class="field">
+        <label for="email">Work email</label>
+        <input id="email" name="email" type="email" autocomplete="email" required />
+        <p class="error" role="alert"></p>
+      </div>
+      <div class="field">
+        <label for="company">Company</label>
+        <input id="company" name="Company" type="text" autocomplete="organization" required />
+        <p class="error" role="alert"></p>
+      </div>
+      <div class="field">
+        <label for="who">Who you are</label>
+        <select id="who" name="Who you are" required>
+          <option value="In-house Finance / FinOps team">In-house Finance / FinOps team</option>
+          <option value="Accounting or Bookkeeping firm">Accounting or Bookkeeping firm</option>
+          <option value="Engineering or Technical leadership">Engineering or Technical leadership</option>
+          <option value="Founder or Operator">Founder or Operator</option>
+        </select>
+        <p class="error" role="alert"></p>
+      </div>
+      <div class="field">
+        <label for="topic">What can we help with?</label>
+        <select id="topic" name="Topic" required>
+          <option value="">Choose one</option>
+          <option value="AI enablement and FinOps team training">AI enablement and FinOps team training</option>
+          <option value="Fabriq Documents — Hosted BYOK or setup">Fabriq Documents — Hosted BYOK or setup</option>
+          <option value="Fabriq Books — Multi-entity setup or walkthrough">Fabriq Books — Multi-entity setup or walkthrough</option>
+          <option value="Deployment and setup (self-hosted or hosted BYOK)">Deployment and setup (self-hosted or hosted BYOK)</option>
+          <option value="Custom integrations and finance workflows">Custom integrations and finance workflows</option>
+        </select>
+        <p class="error" role="alert"></p>
+      </div>
+      <div class="field">
+        <label for="ledger">Primary accounting system</label>
+        <select id="ledger" name="Primary accounting system" required>
+          <option value="">Choose one</option>
+          <option>QuickBooks Online</option>
+          <option>Xero</option>
+          <option>Zoho Books</option>
+          <option>NetSuite / Other ERP</option>
+          <option>Multiple systems / Starting fresh</option>
+        </select>
+        <p class="error" role="alert"></p>
+      </div>
+      <div class="field">
+        <label for="notes">Workflow, goals, or questions <span class="quiet">(optional)</span></label>
+        <textarea id="notes" name="Notes" placeholder="E.g. monthly document volume, number of entities, approval needs, or systems you want to connect."></textarea>
+        <p class="error" role="alert"></p>
+      </div>
+      <div class="hp" aria-hidden="true" style="position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0">
+        <label for="gotcha">Leave this blank</label>
+        <input id="gotcha" name="_gotcha" type="text" tabindex="-1" autocomplete="off" />
+      </div>
+      <input type="hidden" name="_subject" value="Fabriq Labs Inquiry" />
+      <input type="hidden" name="thanks" value="" />
+      <p class="note">This goes to hello@fabriqdata.com. No automated sales sequences — we read it and reply personally.</p>
+      <p class="send-error" id="form-error" role="alert" hidden>That did not send. Email <a href="mailto:hello@fabriqdata.com">hello@fabriqdata.com</a> and we will write back.</p>
+      <button class="btn" type="submit">Send inquiry</button>
+    </form>
+    <p class="done" id="form-done" tabindex="-1" hidden>We have it. We’ll write back shortly.</p>
+  </main>
+
+  <footer class="colophon">
+    <a class="mark" href="index.html">fabriq <em>labs</em></a>
+    <div class="colophon-links">
+      <span>© 2026 fabriq labs, Inc.</span>
+      <a href="products/documents.html">Fabriq Documents</a>
+      <a href="products/books.html">Fabriq Books</a>
+      <a href="services.html">Services</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="terms.html">Terms</a>
+      <a href="https://www.linkedin.com/company/fabriq-labs" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg></a>
+    </div>
+  </footer>
+  <script src="form.config.js"></script>
+  <script src="site.js"></script>
+</body>
+</html>

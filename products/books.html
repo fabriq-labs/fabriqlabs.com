@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Fabriq Books — Open-Source Multi-Entity AI Accounting Workspace</title>
+  <meta name="description" content="Fabriq Books is an open-source multi-entity AI accounting workspace and plain-SQL PostgreSQL ledger that sits alongside QuickBooks Online or runs multi-entity consolidation, AP/AR subledgers, and custom metadata workflows." />
+  <link rel="icon" href="../media/fabriq-logo.png" type="image/png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Poppins:wght@500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,500;1,8..60,500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../site.css" />
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="bar">
+    <a class="mark" href="../index.html">fabriq <em>labs</em></a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary">Menu</button>
+    <nav id="primary" aria-label="Primary">
+      <div class="menu">
+        <button type="button" aria-expanded="false" aria-controls="menu-products">Products</button>
+        <div class="panel" id="menu-products" hidden>
+          <ul>
+            <li>
+              <a href="documents.html">
+                <strong>Fabriq Documents <span class="panel-tag">v0.1</span></strong>
+                <span>Open-source AI document &amp; pre-accounting layer on top of QuickBooks Online and any ledger.</span>
+              </a>
+            </li>
+            <li>
+              <a href="books.html" aria-current="page">
+                <strong>Fabriq Books</strong>
+                <span>Open-source multi-entity AI accounting workspace, subledgers, and plain-SQL ledger.</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="menu">
+        <button type="button" aria-expanded="false" aria-controls="menu-services">Services</button>
+        <div class="panel" id="menu-services" hidden>
+          <ul>
+            <li>
+              <a href="../services.html#training">
+                <strong>AI Enablement &amp; FinOps Training</strong>
+                <span>Practical workshops, coding guidance playbooks, and safe BYOK controls for finance teams.</span>
+              </a>
+            </li>
+            <li>
+              <a href="../services.html#setup">
+                <strong>Setup &amp; Hosted Deployment</strong>
+                <span>Self-hosted or dedicated single-tenant BYOK setup configured for your entities and ledger.</span>
+              </a>
+            </li>
+            <li>
+              <a href="../services.html#integrations">
+                <strong>Custom Integrations &amp; Workflows</strong>
+                <span>Custom ERP, bank, capture, and approval processes built on the Fabriq kernel.</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <a href="../services.html" class="nav-spacer">About our practice</a>
+      <a class="btn" href="../contact.html">Talk to us</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <p class="eyebrow">Fabriq Books · Full Mode (AGPL-3.0 + Hosted BYOK)</p>
+      <h1 class="wide">Multi-entity AI accounting workspace on PostgreSQL you own.</h1>
+      <p class="lede">
+        Keep QuickBooks Online as your statutory system of record, or consolidate multiple legal entities in one place. Fabriq Books unlocks the complete double-entry ledger, AP/AR subledgers, bank and ERP imports, and a metadata-driven engine — built on the exact same backend as Fabriq Documents.
+      </p>
+      <div class="actions">
+        <a class="btn" href="../contact.html?topic=books">Book an architecture walkthrough</a>
+        <a class="btn btn-secondary" href="documents.html">Start with Fabriq Documents</a>
+      </div>
+    </section>
+
+    <section class="section" id="capabilities">
+      <div class="section-head">
+        <h2>What Full Mode unlocks on top of Documents.</h2>
+        <p>Every capability in Fabriq Documents stays included — plus consolidated reporting, subledgers, bank feeds, and an extensible metadata kernel.</p>
+      </div>
+
+      <div class="cards">
+        <article>
+          <h3>Plain-SQL Double-Entry Ledger</h3>
+          <p>Every report is a direct sum over one <code>posting</code> table with explicit debits, credits, and immutable reversals. Your controller or data engineer can verify any trial balance directly with <code>psql</code>.</p>
+          <div class="screen">
+            <div class="screen-window">
+<pre class="screen-code">SELECT a.code, a.name,
+       SUM(dr) AS debits,
+       SUM(cr) AS credits
+FROM legs
+JOIN account a ON a.id = legs.account_id
+GROUP BY a.code, a.name
+ORDER BY a.code;</pre>
+            </div>
+          </div>
+        </article>
+
+        <article>
+          <h3>Multi-Entity &amp; FX Consolidation</h3>
+          <p>Manage multiple legal entities under one chart of accounts. Run Trial Balance, Income Statement, Combined Income, Balance Sheet, Cash Flow, and AP Aging across entities using explicit exchange rates — missing rates are flagged, never guessed.</p>
+          <div class="screen">
+            <div class="screen-window">
+              <ul class="screen-rows">
+                <li><span>US Parent (USD)</span><em>Base</em><b>$184,200</b></li>
+                <li><span>Canada Sub (CAD)</span><em>1.40 Spot</em><b>$62,400</b></li>
+                <li><span>India Sub (INR)</span><em>84.10 Avg</em><b>$31,850</b></li>
+                <li><span>Consolidated Net</span><em class="ok">Tied out</em><b>$278,450</b></li>
+              </ul>
+            </div>
+          </div>
+        </article>
+
+        <article>
+          <h3>AP &amp; AR Subledgers</h3>
+          <p>Track quotes, sales orders, customer invoices, payment receipts, credit notes, supplier bills, supplier payments, and applications — with every bill linked directly back to its source PDF.</p>
+          <div class="screen">
+            <div class="screen-window">
+              <ul class="screen-rows">
+                <li><span>Invoice #2041 · Acme</span><em class="ok">Applied</em><b>$14,500</b></li>
+                <li><span>Bill #1048 · Northwind</span><em>PDF linked</em><b>$2,150</b></li>
+                <li><span>Credit Note #108</span><em>Settled</em><b>-$420</b></li>
+                <li><span>AP Aging · 30 days</span><em>2 open</em><b>$2,568</b></li>
+              </ul>
+            </div>
+          </div>
+        </article>
+
+        <article>
+          <h3>Bring QuickBooks With You</h3>
+          <p>Import customers, vendors, items, accounts, tax codes, invoices, payments, and credit notes from QuickBooks Online into native, queryable Books tables — re-runnable and idempotent alongside your existing QBO company.</p>
+          <div class="screen screen-img">
+            <img src="../media/connectors.png" alt="Banks, Bill.com, and Salesforce feed into Fabriq. QuickBooks connects both ways." width="1200" height="800" />
+          </div>
+        </article>
+
+        <article>
+          <h3>Optional Banking &amp; Investing Add-Ons</h3>
+          <p>Extend the core with runtime add-ons without bloating your base install: connect bank and card feeds via the Plaid add-on, suggest GL accounts on uncategorized bank lines, or track holdings and options income via the Questrade add-on.</p>
+          <div class="screen">
+            <div class="screen-window">
+              <ul class="screen-rows">
+                <li><span>Plaid Bank Feeds</span><em class="ok">Add-on</em><b>Active</b></li>
+                <li><span>LLM Bank Categorization</span><em>BYOK</em><b>Review</b></li>
+                <li><span>Questrade Portfolio</span><em class="ok">Add-on</em><b>Optional</b></li>
+                <li><span>Custom Runtime Add-on</span><em>Your code</em><b>Supported</b></li>
+              </ul>
+            </div>
+          </div>
+        </article>
+
+        <article>
+          <h3>Metadata-Driven Kernel</h3>
+          <p>Lists, forms, role permissions, and REST endpoints come from seeded metadata (<code>view.data_graph</code>) rather than hand-coded CRUD boilerplate. Add custom models, workflows, and screens cleanly for your finance org.</p>
+          <div class="screen">
+            <div class="screen-window">
+              <ul class="screen-rows">
+                <li><span>view.data_graph</span><em>Master UI</em><b>Generated</b></li>
+                <li><span>role_view &amp; permission</span><em>RBAC</em><b>Enforced</b></li>
+                <li><span>workflow_flow</span><em>Approvals</em><b>Audited</b></li>
+                <li><span>llm_trace</span><em>AI cost</em><b>Logged</b></li>
+              </ul>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="compare">
+      <div class="section-head">
+        <h2>Fabriq Documents vs. Fabriq Books</h2>
+        <p>Both run on the exact same open-source codebase and PostgreSQL schema. Choose the UI surface that matches your team today.</p>
+      </div>
+
+      <div class="table-wrap">
+        <table class="spec-table">
+          <thead>
+            <tr>
+              <th>Capability</th>
+              <th>Fabriq Documents (Documents Mode)</th>
+              <th>Fabriq Books (Full Mode)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Primary Role</td>
+              <td>Focused AI receipt &amp; bill capture layer on top of QuickBooks Online or any ledger</td>
+              <td>Full multi-entity AI accounting workspace, consolidation &amp; custom finance platform</td>
+            </tr>
+            <tr>
+              <td>Document Capture, AI Assist &amp; Smart Split</td>
+              <td>Included</td>
+              <td>Included</td>
+            </tr>
+            <tr>
+              <td>Multi-Stage Approvals &amp; Role Controls</td>
+              <td>4 fixed systemic roles (Submitter, Approver, Bookkeeper, Super Admin)</td>
+              <td>Full configurable RBAC, custom roles, views &amp; Workbench action inbox</td>
+            </tr>
+            <tr>
+              <td>QuickBooks Online &amp; CSV Output</td>
+              <td>Direct QBO API sync (COA, vendors, taxes, bills + PDF) &amp; duplicate-safe CSV</td>
+              <td>Direct QBO API + full historical QBO import &amp; consolidated reporting</td>
+            </tr>
+            <tr>
+              <td>Multi-Entity Ledger &amp; Financial Reports</td>
+              <td>Runs quietly underneath for clean audit trail</td>
+              <td>Full Trial Balance, P&amp;L, Combined Income, Balance Sheet, Cash Flow, AP Aging</td>
+            </tr>
+            <tr>
+              <td>Subledgers &amp; Runtime Add-Ons</td>
+              <td>Hidden to keep the UI minimal</td>
+              <td>Sales/AR, Purchases/AP, Plaid banking, Questrade investing &amp; custom add-ons</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="cta-band">
+      <h2>See how Fabriq Books fits your multi-entity stack.</h2>
+      <p>We’ll walk through the PostgreSQL ledger model, QuickBooks integration, and custom workflow options with your finance and engineering leads.</p>
+      <div class="actions">
+        <a class="btn" href="../contact.html?topic=books">Book an architecture walkthrough</a>
+        <a class="btn btn-secondary" href="../services.html#integrations">Custom integrations</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="colophon">
+    <a class="mark" href="../index.html">fabriq <em>labs</em></a>
+    <div class="colophon-links">
+      <span>© 2026 fabriq labs, Inc.</span>
+      <a href="documents.html">Fabriq Documents</a>
+      <a href="books.html">Fabriq Books</a>
+      <a href="../services.html">Services</a>
+      <a href="../privacy.html">Privacy Policy</a>
+      <a href="../terms.html">Terms</a>
+      <a href="https://www.linkedin.com/company/fabriq-labs" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg></a>
+    </div>
+  </footer>
+  <script src="../site.js"></script>
+</body>
+</html>

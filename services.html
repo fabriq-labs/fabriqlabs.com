@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Services — Fabriq Labs</title>
+  <meta name="description" content="AI enablement and training for finance operations teams, turnkey Fabriq Documents and Fabriq Books setup, and custom accounting integrations." />
+  <link rel="icon" href="media/fabriq-logo.png" type="image/png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Poppins:wght@500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,500;1,8..60,500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="site.css" />
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="bar">
+    <a class="mark" href="index.html">fabriq <em>labs</em></a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary">Menu</button>
+    <nav id="primary" aria-label="Primary">
+      <div class="menu">
+        <button type="button" aria-expanded="false" aria-controls="menu-products">Products</button>
+        <div class="panel" id="menu-products" hidden>
+          <ul>
+            <li>
+              <a href="products/documents.html">
+                <strong>Fabriq Documents <span class="panel-tag">v0.1</span></strong>
+                <span>Open-source AI document &amp; pre-accounting layer on top of QuickBooks Online and any ledger.</span>
+              </a>
+            </li>
+            <li>
+              <a href="products/books.html">
+                <strong>Fabriq Books</strong>
+                <span>Open-source multi-entity AI accounting workspace, subledgers, and plain-SQL ledger.</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="menu">
+        <button type="button" aria-expanded="false" aria-controls="menu-services">Services</button>
+        <div class="panel" id="menu-services" hidden>
+          <ul>
+            <li>
+              <a href="services.html#training">
+                <strong>AI Enablement &amp; FinOps Training</strong>
+                <span>Practical workshops, coding guidance playbooks, and safe BYOK controls for finance teams.</span>
+              </a>
+            </li>
+            <li>
+              <a href="services.html#setup">
+                <strong>Setup &amp; Hosted Deployment</strong>
+                <span>Self-hosted or dedicated single-tenant BYOK setup configured for your entities and ledger.</span>
+              </a>
+            </li>
+            <li>
+              <a href="services.html#integrations">
+                <strong>Custom Integrations &amp; Workflows</strong>
+                <span>Custom ERP, bank, capture, and approval processes built on the Fabriq kernel.</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <a href="services.html" class="nav-spacer" aria-current="page">About our practice</a>
+      <a class="btn" href="contact.html">Talk to us</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <p class="eyebrow">Consulting &amp; Implementation</p>
+      <h1 class="wide">Practical AI adoption for finance operations teams.</h1>
+      <p class="lede">
+        We work alongside controllers, accounting firms, and finance operations leaders to build internal AI proficiency, deploy open-source tooling on top of your ledger, and engineer custom integrations.
+      </p>
+      <div class="actions">
+        <a class="btn" href="contact.html">Book a consultation</a>
+        <a class="btn btn-secondary" href="#engagements">How engagements work</a>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="service-list">
+        <article class="service-band" id="training">
+          <div class="service-band-meta">
+            <span class="pillar-num">01 · Enablement</span>
+            <h2>AI Enablement &amp; FinOps Team Training</h2>
+            <p>
+              Most finance teams want the speed of AI without risking messy books, hallucinated GL codes, or leaking sensitive vendor data. We train your bookkeepers, AP clerks, and controllers on practical, auditable AI workflows they can run every day.
+            </p>
+            <p class="service-who"><strong>Best for:</strong> In-house finance teams, controllers, and accounting or CAS practices modernizing document intake, coding, and month-end review.</p>
+          </div>
+          <div class="service-deliverables">
+            <h4>What we deliver</h4>
+            <ul class="check-list">
+              <li>Finance workflow audit: pinpoint bottlenecks across document intake, AP coding, approvals, and reconciliation</li>
+              <li>Hands-on workshops: writing effective plain-language supplier coding guidance and deterministic split rules</li>
+              <li>Human-in-the-loop QA playbooks: exception handling, tax tie-out checks, and approval separation of duties</li>
+              <li>BYOK AI governance: model selection (OpenAI, Anthropic, Grok, OpenRouter), cost visibility, and prompt auditability</li>
+            </ul>
+            <a class="text-link" href="contact.html?topic=training">Inquire about team training →</a>
+          </div>
+        </article>
+
+        <article class="service-band" id="setup">
+          <div class="service-band-meta">
+            <span class="pillar-num">02 · Implementation</span>
+            <h2>Product Setup &amp; Managed Deployment</h2>
+            <p>
+              Skip the trial-and-error of wiring up infrastructure, accounting masters, and capture pipelines. We stand up Fabriq Documents or Fabriq Books in your own cloud or as a dedicated single-tenant hosted BYOK instance — ready for your next close.
+            </p>
+            <p class="service-who"><strong>Best for:</strong> Businesses and accounting firms that want production-ready open-source tooling in days, with zero vendor lock-in.</p>
+          </div>
+          <div class="service-deliverables">
+            <h4>What we deliver</h4>
+            <ul class="check-list">
+              <li>Infrastructure provisioning: Docker/VPC self-hosting or dedicated single-tenant Railway BYOK deployment with persistent storage and backups</li>
+              <li>Accounting configuration: Chart of Accounts, legal entities, tax groups, exchange rates, user roles, and multi-stage approval rules</li>
+              <li>Direct QuickBooks Online OAuth setup + Google Drive and Gmail capture automations</li>
+              <li>Initial supplier library: Smart Split rules and AI Assist coding guidance tuned on your real invoices</li>
+            </ul>
+            <a class="text-link" href="contact.html?topic=setup">Request setup &amp; deployment →</a>
+          </div>
+        </article>
+
+        <article class="service-band" id="integrations">
+          <div class="service-band-meta">
+            <span class="pillar-num">03 · Engineering</span>
+            <h2>Custom Integrations &amp; Finance Workflows</h2>
+            <p>
+              Every real finance stack has edge cases — multiple entities, bespoke billing systems, custom approval hierarchies, or proprietary ERPs. Because Fabriq is open source and built on a metadata-driven kernel, we extend it cleanly around your exact process.
+            </p>
+            <p class="service-who"><strong>Best for:</strong> Multi-entity businesses and high-volume finance operations teams connecting multiple ERPs, banks, CRMs, or internal databases.</p>
+          </div>
+          <div class="service-deliverables">
+            <h4>What we deliver</h4>
+            <ul class="check-list">
+              <li>Custom connectors: ERPs (QuickBooks, Xero, Zoho, NetSuite), bank feeds (Plaid), AP/AR systems, CRMs (Salesforce), and data warehouses</li>
+              <li>Bespoke document and intake pipelines: email, SFTP, API webhooks, and custom validation rules</li>
+              <li>Metadata-driven extensions: custom data models, views, role permissions, and runtime add-ons without forking core accounting</li>
+              <li>SQL reporting &amp; consolidation pipelines directly over your PostgreSQL ledger</li>
+            </ul>
+            <a class="text-link" href="contact.html?topic=integrations">Scope a custom integration →</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="engagements">
+      <div class="section-head">
+        <h2>How engagements work</h2>
+        <p>Every engagement starts with a scoped conversation — no generic templates, no hidden platform lock-in. You keep every line of configuration, every SQL view, and every workflow we build.</p>
+      </div>
+      <div class="pillars">
+        <article>
+          <span class="pillar-num">1–2 Weeks</span>
+          <h3>AI Readiness &amp; Training Sprint</h3>
+          <p>Workflow audit, hands-on finance team workshops, BYOK governance setup, and a concrete roadmap prioritized by hours saved per close.</p>
+        </article>
+        <article>
+          <span class="pillar-num">Fixed Scope</span>
+          <h3>Turnkey Product Setup</h3>
+          <p>End-to-end deployment of Fabriq Documents or Fabriq Books (self-hosted or dedicated BYOK), QuickBooks wiring, approval rules, and team handoff.</p>
+        </article>
+        <article>
+          <span class="pillar-num">Ongoing</span>
+          <h3>FinOps Engineering Partner</h3>
+          <p>Monthly retainer for custom integrations, new entity rollouts, runtime add-ons, upgrades, and priority support as your finance stack evolves.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="cta-band">
+      <h2>Bring us your messiest finance workflow.</h2>
+      <p>Tell us what accounting system you run, how your team handles documents and close today, and where you want to start.</p>
+      <div class="actions">
+        <a class="btn" href="contact.html">Talk to us</a>
+        <a class="btn btn-secondary" href="products/documents.html">Explore Fabriq Documents</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="colophon">
+    <a class="mark" href="index.html">fabriq <em>labs</em></a>
+    <div class="colophon-links">
+      <span>© 2026 fabriq labs, Inc.</span>
+      <a href="products/documents.html">Fabriq Documents</a>
+      <a href="products/books.html">Fabriq Books</a>
+      <a href="services.html">Services</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="terms.html">Terms</a>
+      <a href="https://www.linkedin.com/company/fabriq-labs" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg></a>
+    </div>
+  </footer>
+  <script src="site.js"></script>
+</body>
+</html>

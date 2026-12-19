@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Fabriq Documents — Open-Source AI Document &amp; Pre-Accounting Layer</title>
-  <meta name="description" content="Fabriq Documents is an open-source, self-hostable AI document capture and pre-accounting layer that sits on top of QuickBooks Online and any ledger. BYOK AI Assist, Smart Split, multi-stage approvals, and direct QBO sync." />
+  <title>Fabriq Documents — Free, Open-Source Receipt &amp; Bill Capture</title>
+  <meta name="description" content="Free, open-source receipt and bill capture for QuickBooks Online and any accounting software. Starts free on Railway and works with your own ChatGPT, Gemini, Claude, or Grok account." />
   <link rel="icon" href="../media/fabriq-logo.png" type="image/png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -24,14 +24,14 @@
           <ul>
             <li>
               <a href="documents.html" aria-current="page">
-                <strong>Fabriq Documents <span class="panel-tag">v0.1</span></strong>
-                <span>Open-source AI document &amp; pre-accounting layer on top of QuickBooks Online and any ledger.</span>
+                <strong>Fabriq Documents <span class="panel-tag">Document Intake</span></strong>
+                <span>Receipt and bill intake, AI coding rules, approvals, and QuickBooks sync.</span>
               </a>
             </li>
             <li>
               <a href="books.html">
                 <strong>Fabriq Books</strong>
-                <span>Open-source multi-entity AI accounting workspace, subledgers, and plain-SQL ledger.</span>
+                <span>Multi-entity accounting workspace, AP/AR subledgers, and consolidated reports.</span>
               </a>
             </li>
           </ul>
@@ -43,92 +43,112 @@
           <ul>
             <li>
               <a href="../services.html#training">
-                <strong>AI Enablement &amp; FinOps Training</strong>
-                <span>Practical workshops, coding guidance playbooks, and safe BYOK controls for finance teams.</span>
+                <strong>Team Training</strong>
+                <span>Hands-on workshops to get bookkeepers and controllers comfortable using AI.</span>
               </a>
             </li>
             <li>
               <a href="../services.html#setup">
-                <strong>Setup &amp; Hosted Deployment</strong>
-                <span>Self-hosted or dedicated single-tenant BYOK setup configured for your entities and ledger.</span>
+                <strong>Setup &amp; Hosting</strong>
+                <span>Self-hosted or dedicated deployment wired to your entities and QuickBooks.</span>
               </a>
             </li>
             <li>
               <a href="../services.html#integrations">
-                <strong>Custom Integrations &amp; Workflows</strong>
-                <span>Custom ERP, bank, capture, and approval processes built on the Fabriq kernel.</span>
+                <strong>Custom Agents &amp; Integrations</strong>
+                <span>Close, AR, e-commerce reconciliation, and custom ERP or bank workflows.</span>
               </a>
             </li>
           </ul>
         </div>
       </div>
-      <a href="../services.html" class="nav-spacer">About our practice</a>
+      <a href="../services.html" class="nav-spacer">Services</a>
       <a class="btn" href="../contact.html">Talk to us</a>
     </nav>
   </header>
 
   <main id="main">
     <section class="hero">
-      <p class="eyebrow">Fabriq Documents · Launching v0.1 (AGPL-3.0 + Hosted BYOK)</p>
-      <h1 class="wide">Open-source receipt &amp; bill capture on top of your ledger.</h1>
+      <p class="eyebrow">Fabriq Documents · Free &amp; Open Source</p>
+      <h1 class="wide">Free, open-source receipt and bill capture for QuickBooks.</h1>
       <p class="lede">
-        Keep QuickBooks Online (or Xero or Zoho) as your system of record. Fabriq Documents is an open-source, self-hostable alternative to Dext — giving your finance team AI-assisted extraction, plain-language coding guidance, deterministic splits, multi-stage approvals, and direct QBO publishing.
+        Stop paying per-document fees to get bills into your books. Fabriq Documents reads your receipts and invoices using your own ChatGPT, Gemini, Claude, or Grok account, routes them for approval, and sends clean entries to QuickBooks Online or CSV. Starts free on Railway’s free plan.
       </p>
       <div class="actions">
-        <a class="btn" href="../contact.html?topic=documents">Request Hosted BYOK or Setup</a>
-        <a class="btn btn-secondary" href="../contact.html?topic=training">Book a team walkthrough</a>
+        <a class="btn" href="#start">Start free</a>
+        <a class="btn btn-secondary" href="../contact.html?topic=documents">Let us host &amp; set it up</a>
+      </div>
+    </section>
+
+    <section class="section" id="why" style="padding-top: 3.75rem;">
+      <div class="pillars">
+        <article>
+          <span class="pillar-num">Free to start</span>
+          <h3>Runs on Railway’s free plan</h3>
+          <p>No monthly software fee, no per-user charges, and no per-document limits. Spin up your own private copy for free.</p>
+        </article>
+        <article>
+          <span class="pillar-num">Your AI</span>
+          <h3>Use the AI you already pay for</h3>
+          <p>Connect your existing ChatGPT, Gemini, Claude, or Grok account directly. You pay your AI provider with zero markup.</p>
+        </article>
+        <article>
+          <span class="pillar-num">Your books</span>
+          <h3>QuickBooks stays your ledger</h3>
+          <p>Nothing touches your books until a person approves it. Approved bills publish straight to QuickBooks with the PDF attached.</p>
+        </article>
       </div>
     </section>
 
     <section class="section" id="capabilities">
       <div class="section-head">
-        <h2>Everything between an inbox PDF and your ledger.</h2>
-        <p>Focused, clutter-free pre-accounting built on top of our full double-entry backend. Nothing reaches your accounting system until a person reviews and approves it.</p>
+        <h2>From inbox to QuickBooks in minutes.</h2>
+        <p>Upload a receipt or vendor bill, check the suggested coding, get approval, and send it to your accounting software.</p>
       </div>
 
       <div class="cards">
         <article>
-          <h3>Flexible Document Capture</h3>
-          <p>Upload PDFs or photos (JPEG, PNG, WebP, HEIC) directly in the browser, automate intake from Google Drive folders or Gmail via Apps Script recipes, or push files from Zapier via API key. Duplicate files are caught automatically.</p>
+          <h3>Capture from anywhere</h3>
+          <p>Upload PDFs or phone photos, sync a Google Drive folder, or pull bills from Gmail. Duplicate uploads are caught automatically.</p>
           <div class="screen screen-capture">
             <div class="capture">
               <figure class="capture-pdf">
                 <img src="../media/northwind-supply.jpg" alt="Northwind Supply invoice 1048, dated April 18, 2026, total $2,150.00" width="864" height="1152" />
               </figure>
               <ol class="capture-lines">
-                <li><span>Corrugated cartons</span><b>$1,600.00</b><em>Supplies &amp; Materials — COGS</em></li>
-                <li><span>Packing labels</span><b>$400.00</b><em>Supplies &amp; Materials — COGS</em></li>
+                <li><span>Corrugated cartons</span><b>$1,600.00</b><em>Supplies &amp; Materials</em></li>
+                <li><span>Packing labels</span><b>$400.00</b><em>Supplies &amp; Materials</em></li>
                 <li><span>Shipping</span><b>$80.00</b><em>Freight &amp; Delivery</em></li>
-                <li><span>Sales tax</span><b>$70.00</b><em>Tax verified against invoice</em></li>
+                <li><span>Sales tax</span><b>$70.00</b><em>Matches invoice tax</em></li>
               </ol>
             </div>
           </div>
         </article>
 
         <article>
-          <h3>AI Assist Coding Guidance</h3>
-          <p>Write coding instructions on a supplier the way you’d brief a junior bookkeeper. Using your own LLM key, AI Assist suggests whole-bill or per-line accounts and taxes, explains why, verifies tax math, and flags personal or unusual items.</p>
+          <h3>AI coding using your own rules</h3>
+          <p>Write plain-English instructions for any vendor, just like briefing a junior bookkeeper. AI suggests the account and tax, explains why, and flags personal items.</p>
           <div class="screen">
             <div class="screen-window">
               <p class="screen-note">“If it’s fuel, code to 6420 Fuel &amp; Oil. If food or coffee, 6810 Meals. Flag anything personal.”</p>
               <ul class="screen-rows">
-                <li><span>Unleaded Fuel</span><em>AI Assist · 6420</em><b>$68.40</b></li>
-                <li><span>Coffee &amp; Snacks</span><em>AI Assist · 6810</em><b>$14.25</b></li>
+                <li><span>Unleaded Fuel</span><em>AI · 6420</em><b>$68.40</b></li>
+                <li><span>Coffee &amp; Snacks</span><em>AI · 6810</em><b>$14.25</b></li>
               </ul>
-              <p class="screen-flag">Flag: Personal grocery item detected — reviewer decides.</p>
+              <p class="screen-flag">Flag: Looks like a personal purchase. Reviewer decides.</p>
             </div>
           </div>
         </article>
 
         <article>
-          <h3>Deterministic Smart Split</h3>
-          <p>When a recurring supplier bill always splits the same way — like 70% business / 30% personal utilities or rent plus a fixed fee — set exact fixed-amount and percentage rules. Zero AI guesswork; reproducible every month.</p>
+          <h3>Automatic split rules</h3>
+          <p>Split recurring bills the exact same way every month, like 70% business and 30% personal utilities or rent plus a fixed fee. No guesswork.</p>
           <div class="screen">
             <div class="screen-window">
               <ul class="screen-rows">
-                <li><span>Service Fee (Fixed)</span><em>From split · 6210</em><b>$150.00</b></li>
-                <li><span>Office Share (70%)</span><em>From split · 6100</em><b>$1,400.00</b></li>
-                <li><span>Owner Share (30%)</span><em>From split · 2400</em><b>$600.00</b></li>
+                <li><span>Service Fee (Fixed)</span><em>Split · 6210</em><b>$150.00</b></li>
+                <li><span>Office Share (70%)</span><em>Split · 6100</em><b>$1,400.00</b></li>
+                <li><span>Owner Share (30%)</span><em>Split · 2400</em><b>$600.00</b></li>
                 <li><span>Bill Total</span><em class="ok">Balanced</em><b>$2,150.00</b></li>
               </ul>
             </div>
@@ -136,43 +156,43 @@
         </article>
 
         <article>
-          <h3>Multi-Stage, Per-Entity Approvals</h3>
-          <p>Set up to five approval stages by amount threshold, routed to specific users, roles, or a submitter’s manager. Customize thresholds per legal entity in each entity’s own currency, with self-approval blocked by default.</p>
+          <h3>Simple approval flows</h3>
+          <p>Require a manager or owner to approve bills above any amount you choose. Set separate limits for each company or currency, with self-approval blocked by default.</p>
           <div class="screen">
             <div class="screen-window">
               <ul class="screen-rows">
-                <li><span>Stage 1 · ≥ $500 USD</span><em>Manager</em><b>Approved</b></li>
-                <li><span>Stage 2 · ≥ $2,000 USD</span><em>Controller</em><em class="warn">Waiting</em></li>
-                <li><span>India Sub · ≥ ₹40,000</span><em>Entity rule</em><b>Active</b></li>
-                <li><span>Self-approval</span><em class="ok">Blocked</em><b>Audit on</b></li>
+                <li><span>Step 1 · $500+ USD</span><em>Manager</em><b>Approved</b></li>
+                <li><span>Step 2 · $2,000+ USD</span><em>Owner</em><em class="warn">Waiting</em></li>
+                <li><span>Canada Co. · $750 CAD</span><em>Own rule</em><b>Active</b></li>
+                <li><span>Self-approval</span><em class="ok">Blocked</em><b>On</b></li>
               </ul>
             </div>
           </div>
         </article>
 
         <article>
-          <h3>Direct QuickBooks Online Sync</h3>
-          <p>Connect QuickBooks Online directly via OAuth — no third-party ETL required. Sync your Chart of Accounts, Vendors, and Tax Codes, and publish accepted bills and purchases with the original PDF or image attached.</p>
+          <h3>Direct QuickBooks Online sync</h3>
+          <p>Connect QuickBooks Online in minutes. Pull in your chart of accounts, vendors, and tax codes, then send approved bills back with the original PDF attached.</p>
           <div class="screen">
             <div class="screen-window">
               <ul class="screen-rows">
-                <li><span>Chart of Accounts</span><em class="ok">Synced · QBO</em><b>142</b></li>
-                <li><span>Vendors &amp; Tax Codes</span><em class="ok">Synced · QBO</em><b>86</b></li>
-                <li><span>Bill #1048 + PDF</span><em>Published</em><b>$2,150</b></li>
-                <li><span>Duplicate export guard</span><em class="ok">Protected</em><b>On</b></li>
+                <li><span>Chart of Accounts</span><em class="ok">Synced</em><b>142</b></li>
+                <li><span>Vendors &amp; Tax Codes</span><em class="ok">Synced</em><b>86</b></li>
+                <li><span>Bill #1048 + PDF</span><em>Sent to QBO</em><b>$2,150</b></li>
+                <li><span>Duplicate protection</span><em class="ok">Protected</em><b>On</b></li>
               </ul>
             </div>
           </div>
         </article>
 
         <article>
-          <h3>Duplicate-Safe CSV for Any Ledger</h3>
-          <p>Running Xero, Zoho Books, NetSuite, or another ERP? Export clean, fully coded CSVs with built-in duplicate-export prevention so the same approved receipt or bill is never booked twice.</p>
+          <h3>Clean CSV for Xero, Zoho &amp; more</h3>
+          <p>Using Xero, Zoho Books, or another accounting tool? Export fully coded bills and receipts as a clean CSV, with built-in checks so nothing gets imported twice.</p>
           <div class="screen">
             <div class="screen-window">
               <ul class="screen-rows">
-                <li><span>Northwind #1048</span><em>Coded · Ready</em><b>$2,150</b></li>
-                <li><span>City Power #8821</span><em>Coded · Ready</em><b>$418</b></li>
+                <li><span>Northwind #1048</span><em>Ready</em><b>$2,150</b></li>
+                <li><span>City Power #8821</span><em>Ready</em><b>$418</b></li>
                 <li><span>Adobe 03-02</span><em class="ok">Exported</em><b>$26.33</b></li>
                 <li><span>Re-export attempt</span><em class="warn">Skipped</em><b>Safe</b></li>
               </ul>
@@ -184,8 +204,8 @@
 
     <section class="section" id="roles">
       <div class="section-head">
-        <h2>Built-in separation of duties.</h2>
-        <p>Fabriq Documents ships with four fixed systemic roles so every person on your team sees only what they need.</p>
+        <h2>Give everyone the right access.</h2>
+        <p>Four built-in roles keep staff, approvers, and bookkeepers out of each other’s way.</p>
       </div>
 
       <div class="table-wrap">
@@ -193,100 +213,100 @@
           <thead>
             <tr>
               <th>Role</th>
-              <th>Documents</th>
-              <th>Transactions, Suppliers &amp; Settings</th>
+              <th>What they can do</th>
+              <th>What stays hidden</th>
             </tr>
           </thead>
           <tbody>
             <tr>
               <td>Submitter</td>
-              <td>Upload receipts and bills; view only their own uploads (My uploads). Cannot edit coding, accept, reject, or export.</td>
-              <td>Capture instructions only. Ledger and transactions stay hidden.</td>
+              <td>Upload receipts and bills and check status on their own uploads.</td>
+              <td>Other people’s files, accounting coding, approvals, and settings.</td>
             </tr>
             <tr>
               <td>Approver</td>
-              <td>View org documents and approve or send back assigned approval tasks (with stage-allowed field edits only).</td>
-              <td>Read-only Transactions and Capture settings.</td>
+              <td>Review assigned bills and approve or send them back with a note.</td>
+              <td>User management, AI settings, and QuickBooks connection settings.</td>
             </tr>
             <tr>
               <td>Bookkeeper</td>
-              <td>Full document processing: edit extracted fields, set AI Assist guidance &amp; Smart Split, submit/accept, reject, and export/publish.</td>
-              <td>Manage Transactions, Suppliers, Chart of Accounts, and Exchange Rates. No user, AI key, or QBO credential access.</td>
+              <td>Code documents, set vendor rules and splits, manage accounts, and export or send to QuickBooks.</td>
+              <td>User access, AI account settings, and approval policy changes.</td>
             </tr>
             <tr>
-              <td>Super Admin</td>
-              <td>Full access across upload, review, approvals, and publishing.</td>
-              <td>Full access to Users, AI Provider (BYOK keys), Approval Policies, and QuickBooks Connections.</td>
+              <td>Admin</td>
+              <td>Manage team members, connect ChatGPT/Gemini/Claude/Grok, set approval rules, and connect QuickBooks.</td>
+              <td>Full access across the workspace.</td>
             </tr>
           </tbody>
         </table>
       </div>
     </section>
 
-    <section class="section" id="deployment">
+    <section class="section" id="start">
       <div class="section-head">
-        <h2>Run it your way — open source, zero token markup.</h2>
-        <p>Every deployment uses your own LLM API keys (OpenAI, Anthropic, Grok, OpenRouter, or custom) and stores your data in PostgreSQL. Public v0.1 self-hosting is launching shortly — hosted BYOK and turnkey setups are available now.</p>
+        <h2>Start free, or let us set it up for you.</h2>
+        <p>Fabriq Documents is open source and runs on Railway’s free plan. If you would rather not touch hosting, we can run and configure it for your business or accounting firm.</p>
       </div>
 
       <div class="deploy-grid">
-        <article class="deploy-card">
-          <span class="badge badge-muted">Self-Hosted · v0.1 Launching</span>
-          <h3>Open Source (AGPL-3.0)</h3>
-          <p>Run Fabriq Documents in your own Docker environment or Railway account with full access to source code and PostgreSQL.</p>
-          <ul class="check-list">
-            <li>Bring your own LLM keys — pay your AI provider directly</li>
-            <li>Docker Compose &amp; one-click Railway blueprint</li>
-            <li>Same Postgres schema as Fabriq Books (zero-migration upgrade)</li>
-          </ul>
-          <div class="deploy-foot">
-            <a class="btn btn-secondary" href="../contact.html?topic=setup">Get notified / request early access</a>
-          </div>
-        </article>
-
         <article class="deploy-card deploy-card-featured">
-          <span class="badge">Available Now</span>
-          <h3>Dedicated Hosted (BYOK)</h3>
-          <p>A dedicated, single-tenant instance we provision and maintain for you — isolated PostgreSQL database and upload volume, with your own AI keys.</p>
+          <span class="badge">Start Free</span>
+          <h3>Run It Free on Railway</h3>
+          <p>Launch your own private copy on Railway’s free plan. No monthly software fee and no per-document limits.</p>
           <ul class="check-list">
-            <li>Zero DevOps — we handle hosting, backups, and upgrades</li>
-            <li>Dedicated single-tenant Postgres &amp; file storage per org</li>
-            <li>Bring your own LLM key — zero markup on AI usage</li>
+            <li>Works on Railway’s free tier (or your own Docker server)</li>
+            <li>Use your existing ChatGPT, Gemini, Claude, or Grok account</li>
+            <li>Full ownership of your files and accounting database</li>
           </ul>
           <div class="deploy-foot">
-            <a class="btn" href="../contact.html?topic=documents">Request Hosted BYOK</a>
+            <a class="btn" href="../contact.html?topic=setup">Request free setup link</a>
           </div>
         </article>
 
         <article class="deploy-card">
-          <span class="badge badge-muted">Consulting + Setup</span>
-          <h3>Turnkey Setup &amp; Team Training</h3>
-          <p>We deploy Fabriq Documents, wire up QuickBooks and capture scripts, tune your top suppliers, and train your finance team.</p>
+          <span class="badge badge-muted">Hands-Off</span>
+          <h3>Hosted For You</h3>
+          <p>Do not want to manage hosting or updates? We run a dedicated private copy for your business or firm.</p>
           <ul class="check-list">
-            <li>Chart of accounts, roles, and approval policy setup</li>
-            <li>AI Assist guidance &amp; Smart Split rules on real invoices</li>
-            <li>Hands-on training for bookkeepers, approvers &amp; submitters</li>
+            <li>Zero technical setup on your side</li>
+            <li>Automatic backups and software updates included</li>
+            <li>Still uses your own AI account with zero markup</li>
           </ul>
           <div class="deploy-foot">
-            <a class="btn btn-secondary" href="../contact.html?topic=training">Book a setup consultation</a>
+            <a class="btn btn-secondary" href="../contact.html?topic=documents">Request hosted plan</a>
+          </div>
+        </article>
+
+        <article class="deploy-card">
+          <span class="badge badge-muted">Done With You</span>
+          <h3>Setup &amp; Team Training</h3>
+          <p>Want a fast rollout? We connect QuickBooks, set up your top vendors and approvals, and train your team.</p>
+          <ul class="check-list">
+            <li>QuickBooks, Gmail, and Google Drive intake connected</li>
+            <li>Vendor coding rules and split rules built on real bills</li>
+            <li>Live walkthrough for your bookkeepers and approvers</li>
+          </ul>
+          <div class="deploy-foot">
+            <a class="btn btn-secondary" href="../contact.html?topic=training">Book a setup call</a>
           </div>
         </article>
       </div>
 
       <div class="callout-strip">
         <div>
-          <strong>Need multi-entity consolidation or a full plain-SQL ledger later?</strong> Fabriq Documents runs on the exact same engine as <a href="books.html">Fabriq Books</a>. Flip one configuration flag to unlock the full workspace with zero migration.
+          <strong>Need multi-entity reporting or full accounting later?</strong> Fabriq Documents runs on the same foundation as <a href="books.html">Fabriq Books</a>. Turn on the full workspace anytime without moving your data.
         </div>
         <a class="text-link" style="margin-top:0;white-space:nowrap" href="books.html">See Fabriq Books →</a>
       </div>
     </section>
 
     <section class="cta-band">
-      <h2>Put an open-source AI document layer on top of QuickBooks.</h2>
-      <p>Tell us how many receipts and bills you process each month and how your approval workflow works today.</p>
+      <h2>Stop paying per-document fees.</h2>
+      <p>Start free on Railway, or talk to us about hosting and setup for your business or bookkeeping practice.</p>
       <div class="actions">
-        <a class="btn" href="../contact.html?topic=documents">Request Hosted BYOK / Setup</a>
-        <a class="btn btn-secondary" href="../services.html">See consulting services</a>
+        <a class="btn" href="../contact.html?topic=documents">Get started or request setup</a>
+        <a class="btn btn-secondary" href="../contact.html?topic=training">Book a quick walkthrough</a>
       </div>
     </section>
   </main>
